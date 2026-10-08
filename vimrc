@@ -150,3 +150,12 @@ function! SetColor()
 endfunction
 autocmd FileType * call SetColor()
 
+" ================= LANGUAGE MAP =====================
+
+" Thai Kedmanee keys -> normal-mode commands (no need to switch keyboard)
+" Each tone mark / upper or lower vowel is its own comma-separated entry (see note)
+let &langmap = 'ุ6,ึ7,ัy,ีu,้h,่j,ิb,ืn,ู^,ํY,๊U,็H,๋J,ฺB,์N,ๅ1ภ4ถ5ค8ต9จ0ข-ช=ๆqไwำeพrะtรiนoยpบ[ล]ฃ\\ฟaหsกdดfเgาkสlว\;ง''ผzปxแcอvทmม\,ใ.ฝ/๑@๒#๓$๔%฿&๕*๖(๗)๘_๙+๐QฎEฑRธTณIฯOญPฐ{ฅ|ฤAฆSฏDโFฌGษKศLซ:ฉCฮVฒ<ฬ>ฦ?'
+set nolangremap   " stop langmap from changing your own key mappings
+
+" Optional: make x / Backspace remove one mark at a time (handy for fixing a wrong tone mark)
+set delcombine
