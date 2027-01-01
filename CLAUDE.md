@@ -4,16 +4,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A personal vim/neovim configuration managed as a repo and deployed via symlinks. The two config files (`vimrc`, `vimrc-plugins`) are symlinked into `$HOME` by the installer; plugins are managed with [vim-plug](https://github.com/junegunn/vim-plug).
+A personal vim configuration managed as a repo and deployed via symlinks. The two config files (`vimrc`, `vimrc-plugins`) are symlinked into `$HOME` by the installer; plugins are managed with [vim-plug](https://github.com/junegunn/vim-plug).
 
 ## Install / Uninstall
 
 ```bash
 ./install    # checks deps, removes old install, symlinks configs, installs vim-plug + plugins
-./uninstall  # removes ~/.vimrc, ~/.vimrc-plugins, ~/.vim, ~/.config/nvim
+./uninstall  # removes ~/.vimrc, ~/.vimrc-plugins, ~/.vim
 ```
 
-Dependencies: `curl`, `git`, `python3`, `exuberant-ctags`
+Dependencies: `vim`, `curl`, `git`, `python3`, `universal-ctags`
 
 ## File structure
 
